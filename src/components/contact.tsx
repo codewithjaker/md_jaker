@@ -534,7 +534,7 @@ export default function Contact() {
                   {
                     icon: <Mail className="h-5 w-5 text-primary" />,
                     title: "Email",
-                    value: "programmingwithjaker@gmail.com",
+                    value: "mohamadjakerhossain86@gmail.com",
                   },
                   {
                     icon: <Linkedin className="h-5 w-5 text-primary" />,
@@ -545,7 +545,7 @@ export default function Contact() {
                   {
                     icon: <Phone className="h-5 w-5 text-primary" />,
                     title: "Phone",
-                    value: "+8801329859741",
+                    value: "+8801880609236",
                   },
                   {
                     icon: <MapPin className="h-5 w-5 text-primary" />,
